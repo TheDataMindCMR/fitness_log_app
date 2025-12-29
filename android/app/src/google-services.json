@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "578412817160",
+    "project_id": "projectfitneog",
+    "storage_bucket": "projectfitneog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578412817160:android:767f7c87ce413dbc071abd",
+        "android_client_info": {
+          "package_name": "com.example.project_fitness_log"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzwT1LHWEqzn2FxE3UJt7Xtoc40VltaA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
